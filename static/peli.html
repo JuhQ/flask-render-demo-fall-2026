@@ -5,29 +5,47 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Peli</title>
     <script src="peli.js" defer></script>
+    <script src="poke.js" defer></script>
+    <link rel="stylesheet" href="peli.css" />
   </head>
   <body>
-    <form id="new-game">
-      <h2>New game</h2>
-      <label
-        >Player name:
-        <input type="text" name="player-name" placeholder="Player name" />
-      </label>
-      <button type="submit">Start</button>
-    </form>
-    <form id="load-game">
-      <h2>Load old game</h2>
-      <label
-        >Player name:
-        <input type="text" name="player-name" placeholder="Player name" />
-      </label>
-      <button type="submit">Start</button>
-    </form>
+    <div class="grid">
+      <form id="new-game">
+        <h2>New game</h2>
+        <label
+          >Player name:
+          <input type="text" name="player-name" placeholder="Player name" />
+        </label>
+        <button type="submit">Start</button>
+      </form>
+      <form id="load-game">
+        <h2>Load old game</h2>
+        <label
+          >Player name:
+          <input type="text" name="player-name" placeholder="Player name" />
+        </label>
+        <button type="submit">Start</button>
+      </form>
 
-    <div id="money">Money: 0</div>
-    <div id="water">Water: 0</div>
+      <div id="money">Money: 0</div>
+      <div id="water">Water: 0</div>
 
-    <button type="button" id="add-money">Add money</button>
-    <button type="button" id="add-water">Add water</button>
+      <button type="button" id="add-money">Add money</button>
+      <button type="button" id="add-water">Add water</button>
+    </div>
+
+    <div style="margin-top: 50px">
+      <p>Pokemon background thing</p>
+
+      <button id="poke-button" type="button">
+        Pokemon appears when you click here
+      </button>
+
+      <button id="poke-button-disappear" type="button">
+        Pokemon disappears when you click here
+      </button>
+
+      <div id="poke-bg"></div>
+    </div>
   </body>
 </html>
